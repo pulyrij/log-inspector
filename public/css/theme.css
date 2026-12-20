@@ -1,5 +1,4 @@
 :root {
-    --font-main: 'Cascadia Code';
 
     --white: #ffffff;
     --black: #000000;
@@ -19,8 +18,14 @@
 
 }
 
+@font-face {
+    font-family: 'Cascadia Mono';
+    src: url('/fonts/CascadiaMono.woff2') format('woff2');
+}
+
 body {
     background-color: var(--color-bg);
+    font-family: 'Cascadia Mono', system-ui, sans-serif;
 }
 #version {
     font-size: 12px;
