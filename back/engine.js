@@ -232,7 +232,11 @@ class Engine{
         } else if (this.#tables.has(this.#labelToId(label))) {
             alreadyExists = true;
         }
+<<<<<<< HEAD
         
+=======
+
+>>>>>>> dev
         if (typeof rowCount !== 'number') {
             errors.push('rowCount must be a number');
         }
