@@ -9,7 +9,8 @@ let socket;
 export default function connect() {
     console.log('Connecting to backend...');
 
-    socket = new WebSocket(`ws://${window.location.hostname}:${PORT}/ws`);
+    const protocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
+    socket = new WebSocket(`${protocol}//${location.host}/ws`);
 
     socket.onopen = () => {
         console.log('Connected to backend');

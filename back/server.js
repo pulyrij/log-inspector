@@ -9,11 +9,5 @@ const server = http.createServer(app);
 initWS(server);
 
 server.listen(PORT, '0.0.0.0', () => {
-    console.log(`Server running on: http://${getServerIP()}:${PORT}`);
+    console.log(`Server running, port: ${PORT}`);
 });
-
-function getServerIP() {
-    return Object.values(os.networkInterfaces())
-        .flat()
-        .find(c => c.family === 'IPv4' && !c.internal)?.address;
-}
